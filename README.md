@@ -2,181 +2,188 @@
 
 ## Latest drops
 
-2026-12-16
-- Albion Online
-  - Dragonfire 16 \- \#3/7 (ends today)
-- Coryphaeus Championships
-  - December Drops  (ends today)
-- DRAGON BALL GEKISHIN SQUADRA
-  - SQUADRA SEASON 7\.3 Drops (ends in 26 days)
-- Genshin Impact
-  - V7\.3 Genshin Impact Drops (ends in 19 days)
-- Kakele Online \- MMORPG
-  - Kakele Online \- Dez 2 (ends in 15 days)
+2026-12-17
+- Captain's Call
+  - Every Day's a Gift (ends in 9 days)
 - Madden NFL 27
-  - Madden 27 ZC 12/16 (ends today)
-- Medivia Online
-  - Vitality World Launch (ends in 6 days)
-- SLICKWAVE
-  - Amethyst Broadcast (ends in 27 days)
+  - Madden 27 ZC 12/17 (ends today)
+- Nioh 3
+  - Chijiko Badge (ends in 14 days)
 - The Quinfall
   - December Drops (ends today)
-- VALORANT
-  - Valkyrae VAL Tournament (ends today)
 
-2026-12-15
+2026-12-16
+- AION 2
+  - Holidays in Atreia (ends in 20 days)
+- Albion Online
+  - Dragonfire 16 \- \#3/7 (ends today)
+- Black Desert
+  - 2026 BDO Drops \(Dec 16\) (ends today)
+  - \[TW\] Streaming Class (ends in 27 days)
+  - \[TW\] Streaming Class (ends in 27 days)
+  - \[TW\] Streaming Class (ends in 27 days)
+  - \[TW\] Streaming Class (ends in 27 days)
+  - \[TW\] Streaming Class (ends in 27 days)
+  - \[TW\] Streaming Class (ends in 27 days)
+- DRAGON BALL GEKISHIN SQUADRA
+  - SQUADRA SEASON 7\.3 Drops (ends in 26 days)
 - Escape from Tarkov
-  - Hold The Point day 5 (ends today)
+  - Hold The Point day 6 (ends today)
 - Eternal Return
   - ようこそルミア島へ (ends today)
-- Legend of YMIR
-  - LOY DROPS\_ALL \(26\_DEC\) (ends in 13 days)
-  - LOY DROPS\_SSS \(26\_DEC\) (ends in 13 days)
-- Me vs\. You
-  - Me vs\. You Release Party (ends in 19 days)
+- Genshin Impact
+  - V7\.3 Genshin Impact Drops (ends in 18 days)
+- Goblin Cleanup
+  - Deez Nutcrackers (ends in 14 days)
+- Gray Zone Warfare
+  - Winter Drops \- MFG (ends today)
+  - Winter Drops \- Stage 5 (ends tomorrow)
+- Hunt Club On Stream
+  - Christmas Drops 4 (ends in 3 days)
+- Kakele Online \- MMORPG
+  - Kakele Online \- Dez 2 (ends in 14 days)
+- Medivia Online
+  - Vitality World Launch (ends in 6 days)
 - Out of the Park Baseball 27
-  - Affiliate12/15/26 (ends today)
-  - DrDynastic 12/15/26 (ends today)
-- Predecessor
-  - ❄️ Crown of Winter Drops (ends in 26 days)
-- Rainbow Six Siege
-  - R6S \- Freeze For All (ends in 20 days)
+  - Affiliate12/16/26 (ends today)
+  - DrDynastic 12/16/26 (ends today)
 - RavenQuest
-  - Emberveil Gifts: Day 1 (ends today)
-- Ravendawn
-  - December 3 (ends in 6 days)
+  - Emberveil Gifts: Day 2 (ends today)
 - Rise Online World
-  - Mobile Drop 250 (ends today)
-  - ROW Drop 679 (ends today)
+  - Mobile Drop 251 (ends today)
+  - ROW Drop 680 (ends today)
+- SLICKWAVE
+  - Amethyst Broadcast (ends in 27 days)
+- STALZONE
+  - Winter 2027, Week 2 (ends in 6 days)
+- Shakes and Fidget
+  - S&F Drops 2/3 (ends in 3 days)
+- The Elder Scrolls Online
+  - New Life Festival (ends in 20 days)
+- VALORANT
+  - Valkyrae VAL Tournament (ends today)
+- World of Tanks
+  - Festive Token Store \#8 (ends tomorrow)
+- World of Tanks: HEAT
+  - HEAT Season 3 \- Week 3 (ends in 6 days)
+
+2026-12-15
+- Legend of YMIR
+  - LOY DROPS\_ALL \(26\_DEC\) (ends in 12 days)
+  - LOY DROPS\_SSS \(26\_DEC\) (ends in 12 days)
+- Me vs\. You
+  - Me vs\. You Release Party (ends in 18 days)
+- Predecessor
+  - ❄️ Crown of Winter Drops (ends in 25 days)
+- Rainbow Six Siege
+  - R6S \- Freeze For All (ends in 19 days)
+- Ravendawn
+  - December 3 (ends in 5 days)
 - Special Events
   - GTA VI Piñata Drop (ends in 28 days)
 - Star Wars: The Old Republic
-  - Game Update 8\.0 Launch (ends in 27 days)
+  - Game Update 8\.0 Launch (ends in 26 days)
 - World of Tanks Console
-  - Heart of the Ice Queen (ends today)
-  - Ice Queens Heart \#1 (ends in 2 days)
+  - Ice Queens Heart \#1 (ends tomorrow)
 - World of Warships
-  - 15\.11 WOWS Channel Drop (ends in 7 days)
+  - 15\.11 WOWS Channel Drop (ends in 6 days)
 
 2026-12-14
 - HITMAN World of Assassination
-  - Galore 1 Purple Toolbox (ends in 4 days)
+  - Galore 1 Purple Toolbox (ends in 3 days)
 - MARVEL Strike Force
-  - MSF \| Dec Week 3 (ends in 5 days)
+  - MSF \| Dec Week 3 (ends in 4 days)
 - Mir Tankov
-  - \#1 Новый год 2027 (ends in 7 days)
+  - \#1 Новый год 2027 (ends in 6 days)
 - Mobile Dungeon
-  - MD Drops Set 3 (ends in 4 days)
+  - MD Drops Set 3 (ends in 3 days)
 - Modern Warships
-  - Weekly Supply Drops \#46 (ends in 4 days)
+  - Weekly Supply Drops \#46 (ends in 3 days)
 - NARAKA: BLADEPOINT
-  - JS2 Weekly 12\.14 (ends in 4 days)
+  - JS2 Weekly 12\.14 (ends in 3 days)
 - Out of the Park Baseball 27
-  - Official 32 (ends in 5 days)
-  - Laptophound 32 (ends in 5 days)
+  - Official 32 (ends in 4 days)
+  - Laptophound 32 (ends in 4 days)
 - Rocket League
-  - Drop Rush: Season 25 (ends in 5 days)
+  - Drop Rush: Season 25 (ends in 4 days)
 - SMITE 2
   - Dec Week 2 (ends in 2 days)
 - Shakes and Fidget
-  - S&F Drops 1/3 (ends in 4 days)
+  - S&F Drops 1/3 (ends in 3 days)
 - Silver Palace
-  - V1\.0 Silver Palace (ends in 18 days)
+  - V1\.0 Silver Palace (ends in 17 days)
 - The Merlies
-  - Merlies (ends in 25 days)
+  - Merlies (ends in 24 days)
 - World of Tanks
-  - Festive Token Store \#7 (ends today)
-  - Support a Streamer (ends in 5 days)
-  - Holiday Ops 2027 (ends in 5 days)
+  - Support a Streamer (ends in 4 days)
+  - Holiday Ops 2027 (ends in 4 days)
 
 2026-12-13
 - GhoulxCards
-  - GhoulxCards Drops (ends in 11 days)
-- Gray Zone Warfare
-  - Winter Drops \- Stage 4 (ends today)
+  - GhoulxCards Drops (ends in 10 days)
 
 2026-12-12
-- Black Desert
-  - Calpheon Ball 2026 (ends today)
 - EVE Online
   - Winter Nexus Drop 2 (ends today)
 
 2026-12-11
 - Escape from Tarkov
-  - Tarkov \- Hold the Point (ends in 9 days)
+  - Tarkov \- Hold the Point (ends in 8 days)
 - Infestation: The New Z
-  - Xmas 2026 Part I (ends in 2 days)
+  - Xmas 2026 Part I (ends tomorrow)
 - MARVEL Contest of Champions
-  - Dec Week 2 \- Anniversary (ends in 2 days)
+  - Dec Week 2 \- Anniversary (ends tomorrow)
 - Marbles on Stream
-  - Marble Day 278 (ends in 2 days)
+  - Marble Day 278 (ends tomorrow)
 - Marvel Rivals
   - Season 11\.5 Twitch Drops (ends in 22 days)
 - Mir Korabley
-  - Lestakorabli \- 26\.12 \#2 (ends in 2 days)
-  - Обновление 26\.12: Часть 2 (ends in 2 days)
+  - Lestakorabli \- 26\.12 \#2 (ends tomorrow)
+  - Обновление 26\.12: Часть 2 (ends tomorrow)
 - Path of Exile 2
   - PoE 2 1\.0 Drops Week 1 (ends tomorrow)
 - Petit Planet
-  - Petit Planet Drops (ends in 21 days)
+  - Petit Planet Drops (ends in 20 days)
 - Sea of Thieves
   - Season 22 Launch Drops\! (ends in 13 days)
   - Sea of Thieves Xmas 2026 (ends in 13 days)
   - Support a Streamer 2026 (ends in 13 days)
   - SoT: Festival of Giving (ends in 13 days)
 - Shakes and Fidget
-  - S&F Droplets (ends tomorrow)
+  - S&F Droplets (ends today)
 - Splinterlands
-  - December Week 2 (ends in 6 days)
+  - December Week 2 (ends in 5 days)
 - Stonestorm
-  - Stonestorm Drops Week 5 (ends in 2 days)
+  - Stonestorm Drops Week 5 (ends tomorrow)
 - The First Descendant
-  - TFD December Drops 1 (ends tomorrow)
+  - TFD December Drops 1 (ends today)
 
 2026-12-10
 - 007 First Light
-  - Hoarfrost 007 First Light (ends in 18 days)
+  - Hoarfrost 007 First Light (ends in 17 days)
 - Aniimo
   - Aniimo Season 2 (ends in 21 days)
 - Drive UP: Together
-  - Drive UP Winter Drops (ends in 8 days)
+  - Drive UP Winter Drops (ends in 7 days)
 - For Honor
-  - FH Directory Dec26 (ends in 22 days)
+  - FH Directory Dec26 (ends in 21 days)
 - GRAIN ROT
-  - Rot & Renovation Drop (ends in 10 days)
+  - Rot & Renovation Drop (ends in 9 days)
 - Modern Warships
-  - Zero\-G Frost Event (ends in 14 days)
+  - Zero\-G Frost Event (ends in 13 days)
 - Star Citizen
-  - Holiday 2026 (ends in 17 days)
+  - Holiday 2026 (ends in 16 days)
 - THE FINALS
   - HOLIDAYS GIFTS '26 (ends in 9 days)
-- UFL
-  - Dec \#2 (ends today)
 - Where Winds Meet
-  - Where Winds Meet Dec2 (ends in 9 days)
+  - Where Winds Meet Dec2 (ends in 8 days)
 - World of Warships
-  - Update 15\.11 Drop: Week 2 (ends tomorrow)
-
-2026-12-09
-- Dungeons & Dragons
-  - D&D Mimic Badge (ends in 14 days)
-  - D&D Red Dragon Badge (ends in 14 days)
-- Rocket League
-  - Club Champs: Sub Drops (ends in 5 days)
-- Rust
-  - Rustmas 2026 (ends in 17 days)
-- STALZONE
-  - Winter 2027, Week 1 (ends today)
-- Warframe
-  - Warframe Xenoflora Badge (ends in 7 days)
-  - Warframe Brysko Badge (ends in 7 days)
-- World of Tanks: HEAT
-  - HEAT Season 3 \- Week 2 (ends today)
+  - Update 15\.11 Drop: Week 2 (ends today)
 
 ## All drops
 
 007 First Light
-- Hoarfrost 007 First Light (ends in 18 days)
+- Hoarfrost 007 First Light (ends in 17 days)
   - Hoarfrost (60 minutes watched)
 
 ACE COMBAT 8: WINGS OF THEVE
@@ -186,6 +193,14 @@ ACE COMBAT 8: WINGS OF THEVE
 AION 2
 - Aion 2 Badge (ends in 2 days)
   - Aion 2 Badge (0 minutes watched)
+- Holidays in Atreia (ends in 20 days)
+  - Resurrection Stone x15 (30 minutes watched)
+  - Customization Voucher x3 (60 minutes watched)
+  - Appearance Change x1 (120 minutes watched)
+  - Soul Codex: Reset x6 (240 minutes watched)
+  - Odyle Energy x8 (360 minutes watched)
+  - Sync Stone x3 (480 minutes watched)
+  - Frosty Snowman x1 (600 minutes watched)
 
 Albion Online
 - Dragonfire 16 \- \#3/7 (ends today)
@@ -200,7 +215,7 @@ Aniimo
   - Vein Essence\*1 (60 minutes watched)
 
 Apex Legends
-- Apex Legends Holiday Mode (ends in 2 days)
+- Apex Legends Holiday Mode (ends tomorrow)
   - Apex Sigil (30 minutes watched)
   - Predator Icon (0 minutes watched)
 
@@ -210,13 +225,13 @@ ARC Raiders
   - ARC Duck (0 minutes watched)
 
 Arena Breakout: Infinite
-- S8 CLOSED BETA DROPS (ends in 13 days)
+- S8 CLOSED BETA DROPS (ends in 12 days)
   - MoreFun 16th Anniversary Jacket (240 minutes watched)
-- ABI PARTNER SUB DROPS (ends in 13 days)
+- ABI PARTNER SUB DROPS (ends in 12 days)
   - S7 ABI PARTNER STICKERS (0 minutes watched)
 
 ARKNIGHTS: ENDFIELD
-- In The World o'Shrooms (ends in 6 days)
+- In The World o'Shrooms (ends in 5 days)
   - Talosian Credit\*10000 (15 minutes watched)
   - Intermediate Combat Record\*15 (30 minutes watched)
   - Arms INSP Set\*3 (60 minutes watched)
@@ -224,15 +239,23 @@ ARKNIGHTS: ENDFIELD
   - Oroberyl\*150 (120 minutes watched)
 
 Black Desert
-- Calpheon Ball 2026 (ends today)
-  - 2 Hour (120 minutes watched)
-  - 4 Hour (240 minutes watched)
-  - 7 Hour (420 minutes watched)
+- 2026 BDO Drops \(Dec 16\) (ends today)
+  - 2 Hour \(Dec 16\) (120 minutes watched)
+- \[TW\] Streaming Class (ends in 27 days)
   - 1 Hour (60 minutes watched)
-  - 10 Hour (600 minutes watched)
+- \[TW\] Streaming Class (ends in 27 days)
+  - 1 Hour (60 minutes watched)
+- \[TW\] Streaming Class (ends in 27 days)
+  - 1 Hour (60 minutes watched)
+- \[TW\] Streaming Class (ends in 27 days)
+  - 1 Hour (60 minutes watched)
+- \[TW\] Streaming Class (ends in 27 days)
+  - 1 Hour (60 minutes watched)
+- \[TW\] Streaming Class (ends in 27 days)
+  - 1 Hour (60 minutes watched)
 
 Blue Protocol: Star Resonance
-- Season 4 Special Drops (ends in 9 days)
+- Season 4 Special Drops (ends in 8 days)
   - Rose Orb \(Bound\) \*100 (15 minutes watched)
   - Rose Orb \(Bound\) \*200 (60 minutes watched)
   - Focus Potion \*3 (30 minutes watched)
@@ -240,33 +263,35 @@ Blue Protocol: Star Resonance
   - Reshaping Crystal \*5 (180 minutes watched)
 
 Brawlhalla
-- Brawl Patch 11\.02 Release (ends in 18 days)
+- Brawl Patch 11\.02 Release (ends in 17 days)
   - Sentinel V2 Commun Colors (60 minutes watched)
   - Morgwyn V2 Commun Colors (120 minutes watched)
   - Caspian V3 Commun Colors (180 minutes watched)
   - Petra V3 Commun Colors (240 minutes watched)
   - Tezca V3 Commun Colors (300 minutes watched)
 
+Captain's Call
+- Every Day's a Gift (ends in 9 days)
+  - 42 Gold (60 minutes watched)
+  - 42 Potions (240 minutes watched)
+  - 24 Catnip (900 minutes watched)
+
 Coin Pusher Live
-- Christmas 2026 (ends in 13 days)
+- Christmas 2026 (ends in 12 days)
   - Tree Pack (120 minutes watched)
   - Gingerbread Pack (240 minutes watched)
   - Gifts Pack (720 minutes watched)
   - Snowman pack (900 minutes watched)
   - Stocking Stuffer (0 minutes watched)
 
-Coryphaeus Championships
-- December Drops  (ends today)
-  - c (90 minutes watched)
-
 Dead by Daylight
-- DbD: Terrifier (ends in 6 days)
+- DbD: Terrifier (ends in 5 days)
   - Season's Beatings Badge (60 minutes watched)
   - Christmas Clown Charm (180 minutes watched)
   - Season's Beatings Banner (360 minutes watched)
 
 Delta Force
-- Winter Fest Sub Drops (ends in 3 days)
+- Winter Fest Sub Drops (ends in 2 days)
   - M1014 \- Clean Evac (0 minutes watched)
 
 DK Online
@@ -299,7 +324,7 @@ Dragon Ball Legends
   - Slot Remover x50 (180 minutes watched)
 
 Drive UP: Together
-- Drive UP Winter Drops (ends in 8 days)
+- Drive UP Winter Drops (ends in 7 days)
   - Horn Sound \(2 h\) (120 minutes watched)
   - Garage Flag \(4 h\) (240 minutes watched)
   - Car Paint \(30 min\) (30 minutes watched)
@@ -315,7 +340,7 @@ ELDEN RING
   - St\. Trina ELDEN RING (0 minutes watched)
 
 Escape from Tarkov
-- Hold The Point day 5 (ends today)
+- Hold The Point day 6 (ends today)
   - Drop 1 (60 minutes watched)
   - Drop 2 (120 minutes watched)
   - Drop 3 (180 minutes watched)
@@ -325,7 +350,7 @@ Escape from Tarkov
   - Drop 7 (420 minutes watched)
   - Drop 8 (480 minutes watched)
   - Drop 9 (540 minutes watched)
-- Tarkov \- Hold the Point (ends in 9 days)
+- Tarkov \- Hold the Point (ends in 8 days)
   - Extraction\_in (15 minutes watched)
 
 Eternal Return
@@ -339,11 +364,11 @@ EVE Online
   - Astero Yoiul Star SKIN (240 minutes watched)
 
 Fallout 76
-- Fallout 76 Dog Badge (ends in 12 days)
+- Fallout 76 Dog Badge (ends in 11 days)
   - Dog Badge (0 minutes watched)
 
 For Honor
-- FH Directory Dec26 (ends in 22 days)
+- FH Directory Dec26 (ends in 21 days)
   - Tier 1 (60 minutes watched)
   - Tier 2 (120 minutes watched)
   - Tier 3 (240 minutes watched)
@@ -356,7 +381,7 @@ Freestyle Football 2
   - 600 Reyal (120 minutes watched)
 
 Genshin Impact
-- V7\.3 Genshin Impact Drops (ends in 19 days)
+- V7\.3 Genshin Impact Drops (ends in 18 days)
   - Genshin Impact Drops (15 minutes watched)
   - Genshin Impact Drops (30 minutes watched)
   - Genshin Impact Drops (45 minutes watched)
@@ -364,16 +389,25 @@ Genshin Impact
   - Genshin Impact Drops (90 minutes watched)
 
 GhoulxCards
-- GhoulxCards Drops (ends in 11 days)
+- GhoulxCards Drops (ends in 10 days)
   - Gift a Sub (0 minutes watched)
   - Watch 30 Minutes (30 minutes watched)
   - Watch 1 Hour (60 minutes watched)
   - Watch 2 Hours (120 minutes watched)
 
+Goblin Cleanup
+- Deez Nutcrackers (ends in 14 days)
+  - Nutcracker Body (60 minutes watched)
+  - Nutcracker Legs (60 minutes watched)
+  - Mimic Gift (180 minutes watched)
+  - Mop Musket (180 minutes watched)
+  - Curly Hair (120 minutes watched)
+  - Shako Hat (120 minutes watched)
+
 GRAIN ROT
-- Rot Squad December Drop (ends in 2 days)
+- Rot Squad December Drop (ends tomorrow)
   - Golden Cog Pads (180 minutes watched)
-- Rot & Renovation Drop (ends in 10 days)
+- Rot & Renovation Drop (ends in 9 days)
   - Golden Elite Pads (180 minutes watched)
   - Golden Stud Pads (360 minutes watched)
 
@@ -382,24 +416,37 @@ Gran Turismo 7
   - 2026 GTWS Finals \- Skyline (0 minutes watched)
 
 Gray Zone Warfare
-- Winter Drops \- Stage 4 (ends today)
+- Winter Drops \- MFG (ends today)
+  - Hideout Pack (30 minutes watched)
+  - MFG Tactical T\-Shirt (45 minutes watched)
+- Winter Drops \- Stage 5 (ends tomorrow)
+  - Stay Frosty Patch (0 minutes watched)
   - Starter Pack 1 (60 minutes watched)
   - Starter Pack 2 (120 minutes watched)
-  - Bad Santa Cap (240 minutes watched)
-  - Tactical Santa Patch (0 minutes watched)
+  - Frosty Cap (240 minutes watched)
 
 HITMAN World of Assassination
-- Galore 1 Purple Toolbox (ends in 4 days)
+- Galore 1 Purple Toolbox (ends in 3 days)
   - The Purple Streak Screwdriver (60 minutes watched)
   - The Purple Streak Wrench (120 minutes watched)
   - The Purple Streak Lockpick (180 minutes watched)
 
 Hold Your Horses
-- Christmas 2026 (ends in 12 days)
+- Christmas 2026 (ends in 11 days)
   - Santa Hat (120 minutes watched)
 
+Hunt Club On Stream
+- Christmas Drops 4 (ends in 3 days)
+  - Gold (600 minutes watched)
+  - Epic (780 minutes watched)
+  - Legendary (900 minutes watched)
+  - Sub (0 minutes watched)
+  - Bronze (60 minutes watched)
+  - Silver (180 minutes watched)
+  - Random (360 minutes watched)
+
 Infestation: The New Z
-- Xmas 2026 Part I (ends in 2 days)
+- Xmas 2026 Part I (ends tomorrow)
   - Skinbox (30 minutes watched)
   - Skinbox (60 minutes watched)
   - Skinbox (90 minutes watched)
@@ -412,7 +459,7 @@ Infestation: The New Z
   - Skinbox (300 minutes watched)
 
 Infinity Nikki
-- V3\.0 Infinity Nikki (ends in 8 days)
+- V3\.0 Infinity Nikki (ends in 7 days)
   - Diamond×10 (15 minutes watched)
   - Diamond×20 (30 minutes watched)
   - Bling×20,000 (45 minutes watched)
@@ -421,7 +468,7 @@ Infinity Nikki
   - Shiny Bubbles x100 (120 minutes watched)
 
 Kakele Online \- MMORPG
-- Kakele Online \- Dez 2 (ends in 15 days)
+- Kakele Online \- Dez 2 (ends in 14 days)
   - Streamer Token (60 minutes watched)
   - Streamer Token (120 minutes watched)
   - Streamer Token (180 minutes watched)
@@ -433,15 +480,15 @@ Kakele Online \- MMORPG
   - Streamer Token (540 minutes watched)
 
 Last Pirates: Die Together
-- Last Pirates Viewer Skin (ends in 4 days)
+- Last Pirates Viewer Skin (ends in 3 days)
   - Twitch Viewer Skin (120 minutes watched)
 
 League of Legends
-- LoL Sub Drop (ends in 12 days)
+- LoL Sub Drop (ends in 11 days)
   - Thrilled To Be Here (0 minutes watched)
 
 Legend of YMIR
-- LOY DROPS\_ALL \(26\_DEC\) (ends in 13 days)
+- LOY DROPS\_ALL \(26\_DEC\) (ends in 12 days)
   - 1 (15 minutes watched)
   - 2 (30 minutes watched)
   - 3 (60 minutes watched)
@@ -452,7 +499,7 @@ Legend of YMIR
   - 8 (660 minutes watched)
   - 9 (780 minutes watched)
   - 10 (900 minutes watched)
-- LOY DROPS\_SSS \(26\_DEC\) (ends in 13 days)
+- LOY DROPS\_SSS \(26\_DEC\) (ends in 12 days)
   - 1 (15 minutes watched)
   - 2 (30 minutes watched)
   - 3 (60 minutes watched)
@@ -470,12 +517,12 @@ Lords Mobile
   - 30\-Minute Rewards (30 minutes watched)
 
 Madden NFL 27
-- Madden 27 ZC 12/16 (ends today)
+- Madden 27 ZC 12/17 (ends today)
   - Madden Twitch Pack (15 minutes watched)
   - Madden Twitch Pack (30 minutes watched)
 
 Marathon
-- Marathon Symbiosis (ends in 6 days)
+- Marathon Symbiosis (ends in 5 days)
   - Antifungal Weapon Skin (180 minutes watched)
   - Savage March Sticker (30 minutes watched)
   - Colony Influx Emblem (60 minutes watched)
@@ -483,11 +530,11 @@ Marathon
   - Gravedigger Drone Weapon Charm (0 minutes watched)
 
 Marbles on Stream
-- Marble Day 278 (ends in 2 days)
+- Marble Day 278 (ends tomorrow)
   - Drop 1 (20 minutes watched)
 
 MARVEL Contest of Champions
-- Dec Week 2 \- Anniversary (ends in 2 days)
+- Dec Week 2 \- Anniversary (ends tomorrow)
   - Drop 1 \- ASD1 (15 minutes watched)
   - Drop 2 \- ASD2 (30 minutes watched)
   - Drop 3 \- ASD3 (45 minutes watched)
@@ -516,11 +563,11 @@ Marvel Rivals
   - Moon Knight「Will of Galacta」Costume (240 minutes watched)
 
 MARVEL Strike Force
-- MSF \| Dec Week 3 (ends in 5 days)
+- MSF \| Dec Week 3 (ends in 4 days)
   - 1 (60 minutes watched)
 
 Me vs\. You
-- Me vs\. You Release Party (ends in 19 days)
+- Me vs\. You Release Party (ends in 18 days)
   - 5 Random Chests again\! (60 minutes watched)
   - Special Title "Release Enjoyer" (120 minutes watched)
   - 7 Days VIP Free (240 minutes watched)
@@ -539,13 +586,13 @@ Medivia Online
   - 50% Exp Boost \(1 hour\) \+ 1000 Mana Points \+ Christmas Vouchers (720 minutes watched)
 
 Mir Korabley
-- Lestakorabli \- 26\.12 \#2 (ends in 2 days)
+- Lestakorabli \- 26\.12 \#2 (ends tomorrow)
   - «Малый набор» — Lestakorabli (60 minutes watched)
-- Обновление 26\.12: Часть 2 (ends in 2 days)
+- Обновление 26\.12: Часть 2 (ends tomorrow)
   - Награды в эфире 26\.12 \#2 (240 minutes watched)
 
 Mir Tankov
-- \#1 Новый год 2027 (ends in 7 days)
+- \#1 Новый год 2027 (ends in 6 days)
   - 1 (120 minutes watched)
   - 2 (240 minutes watched)
   - 3 (420 minutes watched)
@@ -553,18 +600,18 @@ Mir Tankov
   - 5 (840 minutes watched)
 
 Mobile Dungeon
-- MD Drops Set 3 (ends in 4 days)
+- MD Drops Set 3 (ends in 3 days)
   - 25x Crystal (60 minutes watched)
   - 24x Thirst for Adventure (90 minutes watched)
   - 6x Dungeon Key (120 minutes watched)
   - 4x Arena Ticket (30 minutes watched)
 
 Modern Warships
-- Weekly Supply Drops \#46 (ends in 4 days)
+- Weekly Supply Drops \#46 (ends in 3 days)
   - 1 Day of Premium (30 minutes watched)
   - 100 UP's (60 minutes watched)
   - Tactical Consumables Set (90 minutes watched)
-- Zero\-G Frost Event (ends in 14 days)
+- Zero\-G Frost Event (ends in 13 days)
   - 2 Days of Premium (30 minutes watched)
   - Advanced Consumables (60 minutes watched)
   - 200 UP's (120 minutes watched)
@@ -572,16 +619,16 @@ Modern Warships
   - Camo Christmas Khaki (300 minutes watched)
 
 NARAKA: BLADEPOINT
-- JS2 Weekly 12\.14 (ends in 4 days)
+- JS2 Weekly 12\.14 (ends in 3 days)
   - Special Random Gift (60 minutes watched)
 
 NBA 2K27
-- NBA 2K27 Season 3 (ends in 9 days)
+- NBA 2K27 Season 3 (ends in 8 days)
   - S3 Locker Code \(1 hour\) (60 minutes watched)
   - S3 Locker Code \(3 hour\) (180 minutes watched)
 
 Night Crows
-- NC DROPS ALL \(26\_DEC\) (ends in 13 days)
+- NC DROPS ALL \(26\_DEC\) (ends in 12 days)
   - 1 (15 minutes watched)
   - 2 (30 minutes watched)
   - 3 (60 minutes watched)
@@ -592,7 +639,7 @@ Night Crows
   - 8 (660 minutes watched)
   - 9 (780 minutes watched)
   - 10 (900 minutes watched)
-- NC DROPS\_SSS \(26\_DEC\) (ends in 13 days)
+- NC DROPS\_SSS \(26\_DEC\) (ends in 12 days)
   - 1 (15 minutes watched)
   - 2 (30 minutes watched)
   - 3 (60 minutes watched)
@@ -603,30 +650,30 @@ Night Crows
   - 8 (660 minutes watched)
   - 9 (780 minutes watched)
   - 10 (900 minutes watched)
+
+Nioh 3
+- Chijiko Badge (ends in 14 days)
+  - Chijiko Badge (0 minutes watched)
 
 Old School RuneScape
-- OSRS Nostalgia Campaign (ends in 11 days)
+- OSRS Nostalgia Campaign (ends in 10 days)
   - RuneScape Santa Hat (60 minutes watched)
 
-Once Human
-- S5 with Datto and Leopard (ends today)
-  - D&L 4\-hour rewards (240 minutes watched)
-
 Out of the Park Baseball 27
-- Affiliate12/15/26 (ends today)
+- Affiliate12/16/26 (ends today)
+  - 1 (15 minutes watched)
   - 2 (30 minutes watched)
   - 3 (45 minutes watched)
   - 4 (60 minutes watched)
   - 5 (90 minutes watched)
-  - 1 (15 minutes watched)
-- DrDynastic 12/15/26 (ends today)
+- DrDynastic 12/16/26 (ends today)
   - 1 (15 minutes watched)
   - 2 (30 minutes watched)
   - 3 (45 minutes watched)
   - 4 (60 minutes watched)
   - 5 (90 minutes watched)
   - 6 (120 minutes watched)
-- Official 32 (ends in 5 days)
+- Official 32 (ends in 4 days)
   - 1 (90 minutes watched)
   - 2 (180 minutes watched)
   - 3 (270 minutes watched)
@@ -634,14 +681,14 @@ Out of the Park Baseball 27
   - 5 (450 minutes watched)
   - 6 (540 minutes watched)
   - 7 (630 minutes watched)
-- Laptophound 32 (ends in 5 days)
+- Laptophound 32 (ends in 4 days)
   - 1 (120 minutes watched)
   - 2 (240 minutes watched)
   - 3 (360 minutes watched)
   - 4 (480 minutes watched)
 
 Overwatch
-- S6: Chasing Shadows (ends in 20 days)
+- S6: Chasing Shadows (ends in 19 days)
   - Pachiqueen Avatar (180 minutes watched)
   - Pachimattra Avatar (600 minutes watched)
   - Kirimari Avatar (60 minutes watched)
@@ -649,7 +696,7 @@ Overwatch
   - Epic Lootbox (900 minutes watched)
 
 Palia
-- Beyond the Veil (ends in 13 days)
+- Beyond the Veil (ends in 12 days)
   - Tier One (60 minutes watched)
   - Tier Two (180 minutes watched)
   - Tier Three (360 minutes watched)
@@ -660,7 +707,7 @@ Path of Exile 2
   - Caged Hatchling (180 minutes watched)
 
 Petit Planet
-- Petit Planet Drops (ends in 21 days)
+- Petit Planet Drops (ends in 20 days)
   - PTPL Drops (15 minutes watched)
   - Petit Planet Drops (30 minutes watched)
   - Petit Planet Drops (45 minutes watched)
@@ -668,7 +715,7 @@ Petit Planet
   - Petit Planet Drops (120 minutes watched)
 
 Poco Loco
-- Poco Loco Holiday Drops (ends in 2 days)
+- Poco Loco Holiday Drops (ends tomorrow)
   - 50 PocoPoints (60 minutes watched)
   - 100 PocoPoints (120 minutes watched)
   - 200 PocoPoints (240 minutes watched)
@@ -677,7 +724,7 @@ Poco Loco
   - 500 PocoPoints (900 minutes watched)
 
 Predecessor
-- ❄️ Crown of Winter Drops (ends in 26 days)
+- ❄️ Crown of Winter Drops (ends in 25 days)
   - Winterfest Event Core (240 minutes watched)
   - Faith Purple Icon (60 minutes watched)
   - Faith Purple Banner (120 minutes watched)
@@ -685,16 +732,16 @@ Predecessor
   - Quantum Core (720 minutes watched)
 
 Prism TCG
-- First Frost (ends in 13 days)
+- First Frost (ends in 12 days)
   - Prism Card (30 minutes watched)
   - Prism Pack (120 minutes watched)
 
 Rainbow Six Siege
-- R6S \- Freeze For All (ends in 20 days)
+- R6S \- Freeze For All (ends in 19 days)
   - Imprecation Cipher (180 minutes watched)
 
 Ravendawn
-- December 3 (ends in 6 days)
+- December 3 (ends in 5 days)
   - 2x RavenPacks (60 minutes watched)
   - 2x RavenPacks (180 minutes watched)
   - 2x RavenPacks (360 minutes watched)
@@ -703,39 +750,39 @@ Ravendawn
   - 100x Ghostly Infusion (900 minutes watched)
 
 RavenQuest
-- Emberveil Gifts: Day 1 (ends today)
-  - Christmas Gift Box (300 minutes watched)
-  - Christmas Gift Box (360 minutes watched)
-  - Christmas Gift Box (420 minutes watched)
-  - Christmas Gift Box (480 minutes watched)
+- Emberveil Gifts: Day 2 (ends today)
   - Christmas Gift Box (60 minutes watched)
   - Christmas Gift Box (120 minutes watched)
   - Christmas Gift Box (180 minutes watched)
   - Christmas Gift Box (240 minutes watched)
+  - Christmas Gift Box (300 minutes watched)
+  - Christmas Gift Box (360 minutes watched)
+  - Christmas Gift Box (420 minutes watched)
+  - Christmas Gift Box (480 minutes watched)
 
 Rise Online World
-- Mobile Drop 250 (ends today)
-  - Mobile Drop 250 (240 minutes watched)
-- ROW Drop 679 (ends today)
-  - ROW Drop 679 (240 minutes watched)
+- Mobile Drop 251 (ends today)
+  - Mobile Drop 251 (240 minutes watched)
+- ROW Drop 680 (ends today)
+  - ROW Drop 680 (240 minutes watched)
 
 Rocket League
-- Club Champs: Sub Drops (ends in 5 days)
+- Club Champs: Sub Drops (ends in 4 days)
   - Spineral Wheels \(Titanium White\) (0 minutes watched)
-- Drop Rush: Season 25 (ends in 5 days)
+- Drop Rush: Season 25 (ends in 4 days)
   - Nemesis Car Body (60 minutes watched)
   - Tactical Nuke Goal Explosion (120 minutes watched)
   - Viled Decal \(Random Painted\) (180 minutes watched)
   - Point Break Goal Explosion \(Random Painted\) (240 minutes watched)
 
 RuneScape
-- Return to RuneScape (ends tomorrow)
+- Return to RuneScape (ends today)
   - RuneScape Quest Icon (60 minutes watched)
-- Return to RuneScape (ends tomorrow)
+- Return to RuneScape (ends today)
   - RuneScape Quest Icon (60 minutes watched)
 
 RuneScape: Dragonwilds
-- Dragonwilds Luminance (ends in 3 days)
+- Dragonwilds Luminance (ends in 2 days)
   - Dragonwilds Prayer Icon (60 minutes watched)
 
 Rust
@@ -760,7 +807,7 @@ Sea of Thieves
   - Festive Skull (0 minutes watched)
 
 Shakes and Fidget
-- S&F Droplets (ends tomorrow)
+- S&F Droplets (ends today)
   - Soul Taker Drop (90 minutes watched)
   - Fortification Drop (120 minutes watched)
   - Smith Drop (150 minutes watched)
@@ -768,7 +815,7 @@ Shakes and Fidget
   - Gilded Drop (15 minutes watched)
   - Construction Drop (30 minutes watched)
   - Arcane Drop (60 minutes watched)
-- S&F Drops 1/3 (ends in 4 days)
+- S&F Drops 1/3 (ends in 3 days)
   - Gilded Drop (15 minutes watched)
   - Potion Drop (30 minutes watched)
   - Soul Taker Drop (45 minutes watched)
@@ -777,16 +824,25 @@ Shakes and Fidget
   - Time Jump Drop (120 minutes watched)
   - Gem Drop (150 minutes watched)
   - Dancing Drop (180 minutes watched)
+- S&F Drops 2/3 (ends in 3 days)
+  - Winged Drop (30 minutes watched)
+  - Metal Drop (45 minutes watched)
+  - Smith Drop (60 minutes watched)
+  - Construction Drop (90 minutes watched)
+  - Fruit Basket (120 minutes watched)
+  - Random Twitch Epic (150 minutes watched)
+  - Drifting Drop (180 minutes watched)
+  - Gilded Drop (15 minutes watched)
 
 Shroud of the Avatar: Forsaken Virtues
-- Spectator's Collection (ends in 14 days)
+- Spectator's Collection (ends in 13 days)
   - Twitch Purple Dye (30 minutes watched)
   - Spectator's Lantern String (60 minutes watched)
   - Twitch Purple Glowing Dye (120 minutes watched)
   - Spectator's Clockwork Cat (240 minutes watched)
 
 Silver Palace
-- V1\.0 Silver Palace (ends in 18 days)
+- V1\.0 Silver Palace (ends in 17 days)
   - Ounce (15 minutes watched)
   - The Science of All Things (30 minutes watched)
   - Steel Bookmark of Deceit (60 minutes watched)
@@ -794,7 +850,7 @@ Silver Palace
   - Reactor Crystal (120 minutes watched)
 
 Skull and Bones
-- SAB \- Y3S3 (ends in 19 days)
+- SAB \- Y3S3 (ends in 18 days)
   - Ashen Husk (30 minutes watched)
   - Clotweave (60 minutes watched)
   - Agony's Reach (120 minutes watched)
@@ -819,7 +875,7 @@ Special Events
   - Piñata GTA VI code (0 minutes watched)
 
 Splinterlands
-- December Week 2 (ends in 6 days)
+- December Week 2 (ends in 5 days)
   - 1000 Glint (180 minutes watched)
   - 1000 Glint (360 minutes watched)
   - 1000 Glint (540 minutes watched)
@@ -827,7 +883,7 @@ Splinterlands
   - 1000 Glint (900 minutes watched)
 
 STALZONE
-- Winter 2027, Week 1 (ends today)
+- Winter 2027, Week 2 (ends in 6 days)
   - Twitch Shards (180 minutes watched)
   - Twitch Shards (360 minutes watched)
   - Twitch Shards (540 minutes watched)
@@ -835,19 +891,19 @@ STALZONE
   - Twitch Shards (900 minutes watched)
 
 Star Citizen
-- Holiday 2026 (ends in 17 days)
+- Holiday 2026 (ends in 16 days)
   - Myondo Knife (0 minutes watched)
   - Piconalia Sweater (120 minutes watched)
   - Good Gift Sweater (240 minutes watched)
 
 Star Wars: The Old Republic
-- Game Update 8\.0 Launch (ends in 27 days)
+- Game Update 8\.0 Launch (ends in 26 days)
   - Lunar Blurrg Minipet (240 minutes watched)
   - The Follower (60 minutes watched)
   - The Creator (420 minutes watched)
 
 Stonestorm
-- Stonestorm Drops Week 5 (ends in 2 days)
+- Stonestorm Drops Week 5 (ends tomorrow)
   - 6 hours: Hunter's Chest (360 minutes watched)
   - 10 hours: Time Warp Chest (600 minutes watched)
   - 14 hours: Stormwatcher's Chest (840 minutes watched)
@@ -866,6 +922,11 @@ Super Animal Royale
   - RGB Hoodie (180 minutes watched)
   - RGB Dress (240 minutes watched)
 
+The Elder Scrolls Online
+- New Life Festival (ends in 20 days)
+  - 100x Trade Bars (60 minutes watched)
+  - 100x Trade Bars (180 minutes watched)
+
 THE FINALS
 - HOLIDAYS GIFTS '26 (ends in 9 days)
   - Plaid Company (240 minutes watched)
@@ -873,7 +934,7 @@ THE FINALS
   - Fir the Record (60 minutes watched)
 
 The First Descendant
-- TFD December Drops 1 (ends tomorrow)
+- TFD December Drops 1 (ends today)
   - Descendant EXP Boost (15 minutes watched)
   - Hair dye \+ Paints (30 minutes watched)
   - Research Acceleration (60 minutes watched)
@@ -882,11 +943,11 @@ The First Descendant
   - Transcendent Weapon Acquisition Boost (150 minutes watched)
 
 The Merlies
-- Merlies (ends in 25 days)
+- Merlies (ends in 24 days)
   - Merlies (30 minutes watched)
 
 The Outlast Trials
-- Project Cerberus (ends in 20 days)
+- Project Cerberus (ends in 19 days)
   - Soundforce Helmet (90 minutes watched)
   - Reagent Fernand's Genius Invention Cell Item (150 minutes watched)
   - Soundforce Pants (180 minutes watched)
@@ -908,33 +969,25 @@ Tom Clancy's The Division: Resurgence
   - Tier 4 \- Santa Hat (120 minutes watched)
 
 Two Point Museum
-- TPM \- Winter Drops Fest (ends in 13 days)
+- TPM \- Winter Drops Fest (ends in 12 days)
   - Two Point Dino (0 minutes watched)
   - Two Point Pet Rock (30 minutes watched)
-- Museum Stocking Fillers (ends in 13 days)
+- Museum Stocking Fillers (ends in 12 days)
   - Costume Pack (15 minutes watched)
   - Purple Pack (30 minutes watched)
   - Anniversary Pack (45 minutes watched)
-
-UFL
-- Dec \#2 (ends today)
-  - 1 (60 minutes watched)
-  - 2 (120 minutes watched)
-  - 3 (180 minutes watched)
-  - 4 (240 minutes watched)
-  - 5 (300 minutes watched)
 
 VALORANT
 - Valkyrae VAL Tournament (ends today)
   - Slay Ride Buddy (30 minutes watched)
 
 Viking Rise
-- Twitch Drops (ends in 12 days)
+- Twitch Drops (ends in 11 days)
   - 15\-Minute Rewards (15 minutes watched)
   - 30\-Minute Rewards (30 minutes watched)
 
 Voyagers of Nera
-- Creatures and Krakens (ends in 14 days)
+- Creatures and Krakens (ends in 13 days)
   - Twitch Mana Flare (30 minutes watched)
   - Twitch Diving Knife (45 minutes watched)
   - Infused Stone Skimmer (60 minutes watched)
@@ -943,22 +996,22 @@ Voyagers of Nera
   - Infused Stone Glider (0 minutes watched)
 
 Warframe
-- Warframe Xenoflora Badge (ends in 7 days)
+- Warframe Xenoflora Badge (ends in 6 days)
   - Xenoflora Badge (30 minutes watched)
-- Warframe Brysko Badge (ends in 7 days)
+- Warframe Brysko Badge (ends in 6 days)
   - Brysko Badge (0 minutes watched)
 
 Warhammer 40,000: Darktide
-- Release Celebration (ends in 5 days)
+- Release Celebration (ends in 4 days)
   - PoT Veteran Helm (180 minutes watched)
   - PoT Veteran Lower  (60 minutes watched)
   - PoT Veteran Upper (120 minutes watched)
-- Sisters Novitiate Drop (ends in 5 days)
+- Sisters Novitiate Drop (ends in 4 days)
   - PoT Heavy Eviscerator (30 minutes watched)
   - PoT Flamer (60 minutes watched)
 
 Warhammer 40,000: Rogue Trader
-- Rogue Trader DLC 4 Drops (ends in 13 days)
+- Rogue Trader DLC 4 Drops (ends in 12 days)
   - Processional of the Damned Drops (60 minutes watched)
 
 Warhammer 40,000: Space Marine II
@@ -968,7 +1021,7 @@ Warhammer 40,000: Space Marine II
   - Retributors Left Pauldron (30 minutes watched)
 
 West Hunt
-- West Hunt 1\.7 Update (ends in 12 days)
+- West Hunt 1\.7 Update (ends in 11 days)
   - Emotes Drop (15 minutes watched)
   - Zombie Within skin (120 minutes watched)
   - Skins Drop (45 minutes watched)
@@ -976,7 +1029,7 @@ West Hunt
   - Twitcher Drop (60 minutes watched)
 
 Where Winds Meet
-- Where Winds Meet Dec2 (ends in 9 days)
+- Where Winds Meet Dec2 (ends in 8 days)
   - 120min drop Dec2 (120 minutes watched)
   - 180min drop Dec2 (180 minutes watched)
   - 240min drop Dec2 (240 minutes watched)
@@ -985,45 +1038,44 @@ Where Winds Meet
   - 60min drop Dec2 (60 minutes watched)
 
 Wolvesville
-- December 2026 (ends in 12 days)
+- December 2026 (ends in 11 days)
   - Twitch mask (60 minutes watched)
 
 World of Tanks
-- Festive Token Store \#7 (ends today)
+- Festive Token Store \#8 (ends tomorrow)
   - Drop 1 (180 minutes watched)
   - Drop 2 (240 minutes watched)
-- Support a Streamer (ends in 5 days)
+- Support a Streamer (ends in 4 days)
   - Tier I (0 minutes watched)
   - Tier II (0 minutes watched)
-- Holiday Ops 2027 (ends in 5 days)
+- Holiday Ops 2027 (ends in 4 days)
   - Support a Streamer 2027 (0 minutes watched)
-- WoT Holiday Ops 2027 (ends in 16 days)
+- WoT Holiday Ops 2027 (ends in 15 days)
   - WoTSteve (15 minutes watched)
 
 World of Tanks Console
-- Heart of the Ice Queen (ends today)
-  - Heart of the Ice Queen (180 minutes watched)
-- Ice Queens Heart \#1 (ends in 2 days)
+- Ice Queens Heart \#1 (ends tomorrow)
   - Ice Queens Heart \#1 (240 minutes watched)
 
 World of Tanks: HEAT
-- HEAT Season 3 \- Week 2 (ends today)
+- HEAT Season 3 \- Week 3 (ends in 6 days)
+  - M1E1 Xmas Camo (120 minutes watched)
   - Vehicle XP Booster (30 minutes watched)
-  - Booster Pack (120 minutes watched)
+  - Booster Pack (90 minutes watched)
 
 World of Warcraft
-- Cuddly Seafoam Grrgle (ends in 13 days)
+- Cuddly Seafoam Grrgle (ends in 12 days)
   - Cuddly Seafoam Grrgle (240 minutes watched)
 
 World of Warships
-- Update 15\.11 Drop: Week 2 (ends tomorrow)
+- Update 15\.11 Drop: Week 2 (ends today)
   - Update 15\.11 Mission \#2 (90 minutes watched)
   - Twitch Container 15\.11 week \#2 (180 minutes watched)
-- 15\.11 WOWS Channel Drop (ends in 7 days)
+- 15\.11 WOWS Channel Drop (ends in 6 days)
   - Week 3: 250 Community Tokens (60 minutes watched)
 
 Zenless Zone Zero
-- V3\.4 Zenless Zone Zero (ends in 7 days)
+- V3\.4 Zenless Zone Zero (ends in 6 days)
   - 资深调查员记录\*2 (30 minutes watched)
   - 音擎能源模块\*3 (45 minutes watched)
   - 邦布系统控件\*2 (60 minutes watched)
